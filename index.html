@@ -1,43 +1,78 @@
-<!DOCTYPE html>
-<html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <title>Power Gym</title>
-    <link rel="stylesheet" href="css/styles.css">
-</head>
-<body>
+<link rel="stylesheet" href="css/styles.css">
 
 <header>
-    <h1>POWER GYM</h1>
+    
+    <h1>OLYMPUS GYM</h1>
     <nav>
         <a href="index.html">Inicio</a>
         <a href="registro.html">Registro</a>
         <a href="horarios.html">Horarios</a>
         <a href="tendencias.html">Tendencias</a>
         <a href="descuentos.html">Descuentos</a>
+        <a href="tienda.html">Tienda</a>
     </nav>
 </header>
 
-<section class="banner">
-    <img src="C:\Users\SPECTRE\gymweb\GYMWEBSITE\media\banner.jpg" alt="Banner Gimnasio">
-    <h2>Entrena sin límites</h2>
+<section class="hero slider">
+    <div class="hero-content">
+        <h2 id="slider-title">Entrena Más Fuerte</h2>
+        <p id="slider-text">Transforma tu cuerpo con nosotros</p>
+        <button class="cta">Únete Hoy</button>
+    </div>
 </section>
 
-<section class="video">
-    <h2>Conoce nuestro gimnasio</h2>
-    <video controls width="600">
-        <source src="media/promo.mp4" type="video/mp4">
-    </video>
-</section>
+<script src="js/slider.js"></script>
 
-<section class="info">
-    <h2>¿Por qué elegirnos?</h2>
-    <p>Equipos modernos, entrenadores certificados y planes personalizados.</p>
+
+<section class="section">
+    <h2>Áreas del Gimnasio</h2>
+
+    <div class="cards areas">
+        <div class="card area-card" onclick="abrirZona('pesas')">
+            <img src="media/areas/pesas.jpg" alt="Zona de Pesas">
+            <div class="content">
+                <h3>Zona de Pesas</h3>
+                <p>Entrenamiento de fuerza</p>
+            </div>
+        </div>
+
+        <div class="card area-card" onclick="abrirZona('cardio')">
+            <img src="media/areas/cardio.jpg" alt="Zona Cardio">
+            <div class="content">
+                <h3>Zona Cardio</h3>
+                <p>Resistencia y quema calórica</p>
+            </div>
+        </div>
+
+        <div class="card area-card" onclick="abrirZona('funcional')">
+            <img src="media/areas/funcional.jpg" alt="Zona Funcional">
+            <div class="content">
+                <h3>Zona Funcional</h3>
+                <p>Entrenamiento dinámico</p>
+            </div>
+        </div>
+    </div>
+</section>
+<script src="js/main.js"></script>
+
+
+<section class="section">
+    <h2>Galería</h2>
+    <div class="gallery">
+        <img src="media/gym1.jpg">
+        <img src="media/gym2.jpg">
+        <video src="media/promo.mp4" controls></video>
+    </div>
 </section>
 
 <footer>
-    <p>© 2026 Power Gym</p>
+    © 2026 Olympus gym by Dianeth 
 </footer>
+<section id="zona-modal" class="zona oculto">
+    <button class="btn-cerrar" onclick="cerrarZona()">✕</button>
 
-</body>
-</html>
+    <h2 id="zona-titulo"></h2>
+    <p id="zona-descripcion"></p>
+
+    <div class="gallery" id="zona-galeria"></div>
+</section>
